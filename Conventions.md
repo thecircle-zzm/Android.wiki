@@ -4,3 +4,7 @@
   * Follow common principles (like the Single Responsibility Principle).
   * Use packages to split up code by functionality (e.g. adapters, viewmodels, models, utils, ...)
 * Use `Ctrl` + `Alt` + `L` to format individual code files.
+
+# Architecture proposal
+![Architecture proposal](https://www.lucidchart.com/publicSegments/view/30303c25-d5d9-473b-ad1b-0dbde09a33a0/image.png)
+Red elements could be leaved out when considered as not necessary by the team.
