@@ -1,3 +1,3 @@
-# Table of contents
+## Table of contents
 * [Conventions](./Conventions)
 * [Wireframes](./Wireframes)
