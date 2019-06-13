@@ -8,4 +8,4 @@
 ### Architecture
 * Follow common principles (like the Single Responsibility Principle).
 * Use modules for clean arhitecture, use packages to split up code more by functionality
-![Architecture](https://www.lucidchart.com/publicSegments/view/76ad1372-bdeb-48ab-86f2-055c0f541a3d/image.png)
+![Architecture](https://www.lucidchart.com/publicSegments/view/9de6f2e5-d1de-4d55-9c2f-10ae22060e52/image.png)
