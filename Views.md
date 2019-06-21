@@ -6,5 +6,6 @@
 ![Streaming](https://i.imgur.com/kxao3TB.png)
 
 # Physical View
+![Physical](https://www.lucidchart.com/publicSegments/view/4b2bd405-3c6e-4fc6-90e5-44e4e33ba652/image.png)
 
 # Process View
