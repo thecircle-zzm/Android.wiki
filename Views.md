@@ -9,3 +9,7 @@
 ![Physical](https://www.lucidchart.com/publicSegments/view/4b2bd405-3c6e-4fc6-90e5-44e4e33ba652/image.png)
 
 # Process View
+The bottlenecks for this application are:
+- The protocol - RTMP - over TCP. Using an RTP-based protocol over UDP can reduce response time. This is also supported by the Android system (which means that it is optimised to work fast on Android devices).
+- The network (not always): if the bandwith is really low, response time can be slower than usual.
+- While using the application for a while, the smartphone can heat up. When an Android phone is too hot, the CPU is being throttled. This causes a slower experience. A solution for this is to use a "gaming smartphone" with cooling by fans.
