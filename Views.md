@@ -1,7 +1,8 @@
 # Logical View
 Clean architecture:  
 ![Architecture](https://www.lucidchart.com/publicSegments/view/9de6f2e5-d1de-4d55-9c2f-10ae22060e52/image.png)  
-_Note: the architecture has not been fully implemented in the app as of now._
+_Note: the architecture has not been fully implemented in the app as of now._  
+_Green "pills" indicate what kind of functionality is expected to be in those modules._
 
 # Implementation View
 App module | Streaming module
