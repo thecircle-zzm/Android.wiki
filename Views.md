@@ -13,7 +13,9 @@ App module | Streaming module
 ![App](https://i.imgur.com/HLDksIe.png) | ![Streaming](https://i.imgur.com/kxao3TB.png)
 
 # Physical View
-![Physical](https://www.lucidchart.com/publicSegments/view/4b2bd405-3c6e-4fc6-90e5-44e4e33ba652/image.png)
+![Physical](https://www.lucidchart.com/publicSegments/view/4b2bd405-3c6e-4fc6-90e5-44e4e33ba652/image.png)  
+**Notes:**
+* _Arrow direction is only for core data like login info, video packets or chat messages, not for handshakes._
 
 # Process View
 The bottlenecks for this application are:
