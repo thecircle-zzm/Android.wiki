@@ -1,8 +1,11 @@
 # Logical View
 Clean architecture:  
 ![Architecture](https://www.lucidchart.com/publicSegments/view/9de6f2e5-d1de-4d55-9c2f-10ae22060e52/image.png)  
-_Note: the architecture has not been fully implemented in the app as of now._  
-_Green "pills" indicate what kind of functionality is expected to be in those modules._
+**Notes:**
+* _The architecture has not been fully implemented in the app as of now._
+* _Green "pills" indicate what kind of functionality is expected to be in those modules._
+* _Each module has a package for unit tests_
+* _Dependency Injection will take place in either the app module or in a surrounding layer._
 
 # Implementation View
 App module | Streaming module
