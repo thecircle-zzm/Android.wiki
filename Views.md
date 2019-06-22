@@ -24,3 +24,4 @@ The bottlenecks for this application are:
 - While using the application for a while, the smartphone can heat up. When an Android phone is too hot, the CPU is being throttled. This causes a slower experience. A solution for this is to use a "gaming smartphone" with cooling by fans.
 
 # View scenario's
+TODO
