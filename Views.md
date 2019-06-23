@@ -25,4 +25,4 @@ The bottlenecks for this application are:
 
 # View scenario's
 ![](https://www.lucidchart.com/publicSegments/view/bb58eb78-d49e-4eee-8305-8ab2e664a37b/image.png)
-![](https://www.lucidchart.com/publicSegments/view/bb58eb78-d49e-4eee-8305-8ab2e664a37b/image.png)
+![](https://www.lucidchart.com/publicSegments/view/d1fca0f3-f9e7-4c43-bea2-9746e7f7a615/image.png)
